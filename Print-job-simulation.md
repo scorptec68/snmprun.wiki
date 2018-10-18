@@ -1,4 +1,4 @@
-## Printer printing pages with errors program
+## Printer printing pages and encountering errors
 
 ```
 var
