@@ -15,7 +15,7 @@ There are also some convenience types added:
 
 ## Integer
 As its name suggests this is your typical signed integer. It is implemented as an "int" in golang.
-Integers in SNMP are often used like enumerated types and in the MIB specification have associated meanings with each of the values. For example, a printer status of idle (3) and printing (4).
+Integers in SNMP are often used like enumerated types and in the MIB specification can have associated meanings with each of the values. For example, a printer status of 3 could mean "idle" and a value of 4 could mean "printing".
 
 ## Variables program
 
