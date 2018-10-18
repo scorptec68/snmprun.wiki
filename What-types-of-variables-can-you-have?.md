@@ -17,10 +17,10 @@ Oid is an SNMP object id. These are absolute OIDs if they start with a dot (peri
 For example:
 ```
 var
-int-var: integer .1.2.3 [1 = 'first', 2 = 'second']
+x-value: integer .1.2.3 [1 = 'first', 2 = 'second']
 endvar
 run
-int-var = 'second'
+x-value = 'second'
 endrun
 ```
 
