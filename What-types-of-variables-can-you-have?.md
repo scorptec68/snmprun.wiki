@@ -10,7 +10,19 @@ The syntax follows this pattern
 ```
 identifier: type oid [aliases]
 ```
-An identifier is your usual Alphanumeric but it also includes a hyphen. We can use a hyphen as operators must have spaces around them in this language.
+An identifier is your usual Alphanumeric but it also includes a hyphen. We can use a hyphen as operators must have spaces around them in this language and so there can be no confusion about it being a minus sign.
+Aliases are of the form value = 'key' (with single quotes). The alias identifier is always referenced with single quotes.
+Types are specified below.
+Oid is an SNMP object id. These are absolute OIDs if they start with a dot (period) and are relative OIDs if they start with a number (the default prefix is .1.3.6.1).
+For example:
+```
+var
+int-var: integer .1.2.3 [1 = 'first', 2 = 'second']
+endvar
+run
+int-var = 'second'
+endrun
+```
 
 ## Types
 
