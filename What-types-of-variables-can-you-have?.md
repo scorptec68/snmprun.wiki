@@ -72,9 +72,10 @@ A bitset is actually a binary SNMP octet string but each bit encodes a state. To
                                    10 = 'marker supply missing', 11 = 'output near full',
                                    12 = 'output full',   13 = 'input tray empty',
                                    14 = 'overdue prevent maintenance']
+```
 ### Boolean
 A boolean variable has no OID. It is not an exported SNMP variable but rather a variable used for conditional logic in if-statements and loop-statements.
-```
+
 
 ## Variables program
 
