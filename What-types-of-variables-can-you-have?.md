@@ -1,3 +1,17 @@
+## Variables
+
+A variable is declared in a variable section at the start of the program.
+```
+var
+  // variable declarations go here
+endvar
+```
+The syntax follows this pattern
+```
+identifier: type oid [aliases]
+```
+An identifier is your usual Alphanumeric but it also includes a hyphen. We can use a hyphen as operators must have spaces around them in this language.
+
 ## Types
 
 There are not a lot of types in SNMPRun and they are all predefined. The core types are the SNMP v1 types of:
@@ -15,8 +29,12 @@ There are also some convenience types added:
 
 ## Integer
 As its name suggests this is your typical signed integer. It is implemented as an "int" in golang.
-Integers in SNMP are often used like enumerated types and in the MIB specification can have associated meanings with each of the values. For example, a printer status of 3 could mean "idle" and a value of 4 could mean "printing".
-
+Integers in SNMP are often used like enumerated types and in the MIB specification can have associated meanings with each of the values. For example, a printer status of 3 could mean "idle" and a value of 4 could mean "printing". To aid in this type of things, we provide the concept of aliases where an identifier can be assigned to the value in square brackets.
+For example:
+```
+  printer-status: 2.1.25.3.5.1.1.1 integer [1 = 'other', 2 = 'p-unknown', 3 = 'idle', 4 = 'printing', 
+                                            5 = 'warmup']
+```
 ## Variables program
 
 ```
