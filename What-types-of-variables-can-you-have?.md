@@ -1,3 +1,22 @@
+## Types
+
+There are not a lot of types in SNMPRun and they are all predefined. The core types are the SNMP v1 types of:
+* integer
+* string
+* counter
+* guage
+* ipaddress
+* timeticks
+* object id (OID)
+
+There are also some convenience types added:
+* bitset
+* boolean
+
+## Integer
+As its name suggests this is your typical signed integer. It is implemented as an "int" in golang.
+Integers in SNMP are often used like enumerated types and in the MIB specification have associated meanings with each of the values. For example, a printer status of idle (3) and printing (4).
+
 ## Variables program
 
 ```
